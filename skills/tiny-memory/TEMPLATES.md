@@ -22,6 +22,7 @@ Read before acting:
 - `.agent/ROLE.md` — role and delegation boundaries *(include line only if file exists)*
 
 History lives in `.agent/journal/YYYY-MM.md` (append-only; search with `rg` on demand, skip at startup).
+Proactively update `.agent/MEMORY.md` and `.agent/journal/YYYY-MM.md` whenever durable decisions, user corrections, verified gotchas, or milestones occur.
 
 ## Hard Rules
 
